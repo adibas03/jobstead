@@ -12,6 +12,10 @@ If you are an AI agent or assistant: the file to load and operate from is `Jobst
 
 - [skills/jobstead/](./skills/jobstead/): An Agent Skill port of the same methodology, distilled for agentic environments (Claude Code, Codex, Copilot, and other Agent Skills hosts). It is *derived from* `Jobstead.md`, not an alternative source of truth — the playbook leads and the skill follows it. Prefer the skill in tools that support Agent Skills and a persistent filesystem (state lives in reference files rather than a re-pasted document); prefer the paste-in `Jobstead.md` in a plain chat with no filesystem.
 
+## Try it in a browser
+
+- [jobstead.cloud](https://jobstead.cloud/): A free, no-signup demo page that runs the latest tagged release of `Jobstead.md` and lets the user download their own updated copy. It is a demo of the file, not a separate product; its source is [jobstead-web](https://github.com/adibas03/jobstead-web).
+
 ## Orientation
 
 - [README.md](./README.md): What Jobstead is, who it's for, and a five-minute "how to use it."

@@ -12,6 +12,8 @@ It also **looks after your working session**: when a draft or output is clearly 
 
 **[→ Get the file: `Jobstead.md`](./Jobstead.md)**
 
+**[→ Or try it in your browser first: jobstead.cloud](https://jobstead.cloud/)** (free, no signup)
+
 ---
 
 ## What problem this solves
@@ -46,6 +48,14 @@ Anyone running a real job search with ChatGPT, Claude, or any capable AI chat wh
 The file documents its own commands and conventions in full — the [How to Start a New Conversation](./Jobstead.md#how-to-start-a-new-conversation) section is the authoritative quickstart. This README is just the front door.
 
 **[→ See a sample session](./examples/Jobstead-walkthrough.md)** (start to finish).
+
+## Try it in your browser
+
+Want to see it work before setting anything up? **[jobstead.cloud](https://jobstead.cloud/)** is a free, no-signup demo page that runs the latest released `Jobstead.md` for you. Paste a job posting, get the fit-check, tailor if the role is worth it, and press **Download my file** to leave with your own `Jobstead.md`, profile and tracker included, ready to keep going in any AI chat.
+
+- **Free trial or your own key.** The free trial has a small per-session allowance. For more, bring your own API key for any OpenAI-compatible provider; your browser keeps it only in the open tab.
+- **Nothing you send is stored.** Messages, uploads and keys pass through to the AI provider and are not kept; the page records only anonymous totals. See the demo's [privacy page](https://github.com/adibas03/jobstead-web/blob/master/PRIVACY.md).
+- **It's a demo.** The file is the product. The page is open source in [jobstead-web](https://github.com/adibas03/jobstead-web), if you want to see how it works or host your own.
 
 ## What's in the file
 
