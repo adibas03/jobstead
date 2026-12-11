@@ -38,6 +38,8 @@ Propose the **File version** bump in the header to match the version in your Cha
 
 **Versioning: propose, then it's approved at merge.** Propose the version bump and a complete Changelog entry in your PR, in the file's format. The maintainer reviews and approves the version as part of merging — confirming the number is correct and sequential. If another PR lands first and takes your proposed number, you'll rebase to the next one. This mirrors the file's rule that version-generating changes are held until explicitly confirmed: you propose, the maintainer confirms. Batch related changes under one version rather than minting a new version per small tweak — tight version history is a project norm, not just tidiness.
 
+**A release is a `vX.Y` tag.** After merging, the maintainer tags the merge commit with the confirmed version (for example `v3.8`). The demo at [jobstead.cloud](https://jobstead.cloud/) serves the newest version tag, so an untagged change does not reach it. The demo's "What is Jobstead?" text is copied from this README's *What problem this solves*, *Who it's for*, *How to use it*, *A note on honesty* and *What this is not* sections: keep those headings, and keep the numbered steps in *How to use it*. Otherwise the demo shows an older snapshot of that text.
+
 ## The derived skill follows from a contribution
 
 The repo ships two artifacts: `Jobstead.md`, the plain-chat playbook and source of truth, and a **derived Agent Skill** in `skills/jobstead/` — a distillation of the same methodology for agentic tools. The playbook leads; the skill is derived from it.
